@@ -1,0 +1,18 @@
+<svg width="321" height="592" viewBox="0 0 321 592" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_1345_183" fill="white">
+<path d="M0 57.8915H14.2853V14.4729H57.7834V0H0V57.8915Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M0 57.8915H14.2853V14.4729H57.7834V0H0V57.8915Z" stroke-width="1.20135" stroke="black" mask="url(#stroke0_1345_183)"/>
+<mask id="stroke1_1345_183" fill="white">
+<path d="M0 534.135H14.2987V577.513H57.8374V591.973H0V534.135Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M0 534.135H14.2987V577.513H57.8374V591.973H0V534.135Z" stroke-width="1.20135" stroke="black" mask="url(#stroke1_1345_183)"/>
+<mask id="stroke2_1345_183" fill="white">
+<path d="M320.444 57.8648H306.146V14.4867H262.607V0.0273507H320.444V57.8648Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M320.444 57.8648H306.146V14.4867H262.607V0.0273507H320.444V57.8648Z" stroke-width="1.20135" stroke="black" mask="url(#stroke2_1345_183)"/>
+<mask id="stroke3_1345_183" fill="white">
+<path d="M319.904 534.163H305.605V577.541H262.066V592H319.904V534.163Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path d="M319.904 534.163H305.605V577.541H262.066V592H319.904V534.163Z" stroke-width="1.20135" stroke="black" mask="url(#stroke3_1345_183)"/>
+</svg>

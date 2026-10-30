@@ -1,0 +1,150 @@
+.page {
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-bg);
+}
+
+.mainContainer {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(16px, 2.5vw, 40px) clamp(16px, 3vw, 48px);
+}
+
+.mentorsLayout {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  max-width: var(--max-content-width);
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  min-height: 0;
+}
+
+.pageTitle {
+  font-family: var(--font-heading);
+  font-size: clamp(54px, 7.5vw, 110px);
+  font-weight: 400;
+  color: var(--color-text);
+  margin: 0;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  text-transform: lowercase;
+  flex-shrink: 0;
+}
+
+.bracketsContainer {
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  max-height: calc(100vh - 120px);
+}
+
+.scrollableContent {
+  padding-right: 12px;
+}
+
+.mentorGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 2.2vw, 32px) clamp(12px, 1.8vw, 24px);
+  padding: 8px 4px 16px;
+}
+
+.mentorCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.avatarBox {
+  width: clamp(88px, 9vw, 130px);
+  height: clamp(88px, 9vw, 130px);
+  background-color: #ffffff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-bottom: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform var(--transition-fast);
+}
+
+.mentorCard:hover .avatarBox {
+  transform: translateY(-2px);
+}
+
+.avatarImage {
+  width: 90%;
+  height: auto;
+  object-fit: contain;
+}
+
+.mentorInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.mentorName {
+  font-family: var(--font-body);
+  font-size: clamp(12px, 1vw, 14px);
+  font-weight: 600;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.mentorRole {
+  font-family: var(--font-body);
+  font-size: clamp(11px, 0.9vw, 13px);
+  font-weight: 400;
+  color: var(--color-text);
+  opacity: 0.85;
+  word-break: break-word;
+}
+
+/* =========================================
+   Mobile & Tablet View (< 900px)
+   ========================================= */
+@media (max-width: 900px) {
+  .mainContainer {
+    padding: 12px 16px 20px;
+  }
+
+  .mentorsLayout {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .pageTitle {
+    font-size: clamp(40px, 9vw, 64px);
+    text-align: center;
+  }
+
+  .bracketsContainer {
+    width: 100%;
+    max-height: calc(100vh - 150px);
+  }
+
+  .mentorGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+
+  .avatarBox {
+    width: clamp(90px, 26vw, 120px);
+    height: clamp(90px, 26vw, 120px);
+  }
+}

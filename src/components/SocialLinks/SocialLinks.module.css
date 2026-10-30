@@ -1,0 +1,29 @@
+.socialContainer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.socialLink:hover:not(.disabled) {
+  transform: translateY(-2px);
+  opacity: 0.8;
+}
+
+.socialLink.disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+

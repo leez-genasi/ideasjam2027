@@ -1,0 +1,96 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1000;
+  display: flex;
+}
+
+.drawer {
+  position: relative;
+  width: min(85vw, 360px);
+  height: 100%;
+  background-color: var(--color-bg);
+  border-right: 1.5px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 3.5vw, 28px) clamp(20px, 3.5vw, 28px);
+  animation: slideIn 0.25s ease-out;
+  box-sizing: border-box;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.topBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: clamp(16px, 3vw, 24px);
+}
+
+.closeBtn {
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.closeIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.logoSection {
+  margin-bottom: clamp(28px, 4vw, 40px);
+}
+
+.logo {
+  width: clamp(150px, 45vw, 190px);
+  height: auto;
+}
+
+.navMenu {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vw, 28px);
+}
+
+.navItem {
+  font-family: var(--font-body);
+  font-size: clamp(22px, 4.5vw, 26px);
+  font-weight: 500;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.navItem:hover {
+  color: var(--color-accent-primary);
+  transform: translateX(4px);
+}
+
+.navItem.active {
+  color: var(--color-accent-primary);
+  font-weight: 600;
+}
+
+.registerItem {
+  margin-top: 12px;
+  color: var(--color-accent-primary);
+}
+
+.disabledItem {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.disabledItem:hover {
+  transform: none;
+}
