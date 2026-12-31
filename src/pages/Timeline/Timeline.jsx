@@ -12,6 +12,7 @@ const TIMELINE_EVENTS = [
   { id: 6, date_start: '2027-03-27', date_end: '2027-03-27', title: 'Finals' },
 ];
 
+<<<<<<< HEAD
 function getSingaporeDate() {
   const dateParts = Object.fromEntries(
     new Intl.DateTimeFormat('en-CA', {
@@ -52,6 +53,17 @@ function formatTimelineDateRange(startDate, endDate) {
   if (startDate === endDate) return formattedStartDate;
 
   return `${formattedStartDate} - ${formatTimelineDate(endDate)}`;
+=======
+function updateEventStatus(eventDateStartString, eventDateEndString, today) {
+  const eventDateStart = new Date(`${eventDateStartString}T00:00:00`);
+  eventDateStart.setHours(0, 0, 0, 0);
+  const eventDateEnd = new Date(`${eventDateEndString}T00:00:00`);
+  eventDateEnd.setHours(0, 0, 0, 0);
+  
+  console.log(today);
+  if (eventDateStart.getTime() < today.getTime() && eventDateStart.getTime() <= eventDateEnd.getTime()) return true;
+  return false;
+>>>>>>> 7b2294231904589dbe3ff76c73c5ced95b4436c3
 }
 
 export default function Timeline() {
