@@ -16,42 +16,75 @@ export default function Discover() {
 
           <CornerBrackets className={styles.bracketsWrapper}>
             <div className={styles.infoBox}>
-              <h2 className={styles.subtitle}>Envision the Future</h2>
               <p className={styles.introParagraph}>
                 {SITE_CONFIG.tagline}
               </p>
 
               <div className={styles.pillarsGrid}>
                 <div className={styles.pillarCard}>
-                  <span className={styles.pillarNumber}>01</span>
-                  <h3 className={styles.pillarTitle}>Ideation & Validation</h3>
-                  <p className={styles.pillarDesc}>
+                  <h3 className={styles.cardTitle}>Ideation & Validation</h3>
+                  <p className={styles.cardDesc}>
                     Develop problem-solving solutions with guidance from seasoned startup practitioners.
                   </p>
                 </div>
 
                 <div className={styles.pillarCard}>
-                  <span className={styles.pillarNumber}>02</span>
-                  <h3 className={styles.pillarTitle}>Expert Mentorship</h3>
-                  <p className={styles.pillarDesc}>
+                  <h3 className={styles.cardTitle}>Expert Mentorship</h3>
+                  <p className={styles.cardDesc}>
                     Work directly 1-on-1 with industry veterans and tech founders across diverse domains.
                   </p>
                 </div>
 
                 <div className={styles.pillarCard}>
-                  <span className={styles.pillarNumber}>03</span>
-                  <h3 className={styles.pillarTitle}>Exclusive Bootcamps</h3>
-                  <p className={styles.pillarDesc}>
+                  <h3 className={styles.cardTitle}>Exclusive Bootcamps</h3>
+                  <p className={styles.cardDesc}>
                     Sharpen your market validation, product design, financial modeling, and pitching skills.
                   </p>
                 </div>
 
                 <div className={styles.pillarCard}>
-                  <span className={styles.pillarNumber}>04</span>
-                  <h3 className={styles.pillarTitle}>Pitch & Funding</h3>
-                  <p className={styles.pillarDesc}>
+                  <h3 className={styles.cardTitle}>Pitch & Funding</h3>
+                  <p className={styles.cardDesc}>
                     Present your venture to judges, angel investors, and venture capitalists at the Grand Finals.
                   </p>
+                </div>
+              </div>
+
+              <br /> 
+
+              <div className= {styles.theme}>
+                <h2 className={styles.subtitle}>Envision the Future: Empowering a Changing World</h2>
+                <p className={styles.introParagraph}>This year's theme XXX</p>
+                <div className={styles.themeGrid}>
+                  <div className={styles.themeCard}>
+                    <h3 className={styles.cardTitle}>Healthcare & Longevity</h3>
+                    <p className={styles.cardDesc}>
+                      Creating healthcare solutions that adapt to our growing and changing
+   communities.
+                    </p>
+                  </div>
+
+                  <div className={styles.themeCard}>
+                    <h3 className={styles.cardTitle}>Security & Resilience</h3>
+                    <p className={styles.cardDesc}>
+                      Innovations that keep us protected from the uncertainties and dangers
+   of tomorrow.
+                    </p>
+                  </div>
+
+                  <div className={styles.themeCard}>
+                    <h3 className={styles.cardTitle}>Education & Development</h3>
+                    <p className={styles.cardDesc}>
+                      Ideas that help people to engage in lifelong learning and to consistently remould themselves.
+                    </p>
+                  </div>
+
+                  <div className={styles.themeCard}>
+                    <h3 className={styles.cardTitle}>Lifestyle & Community</h3>
+                    <p className={styles.cardDesc}>
+                      Unlocking ways to keep people connected to their communities through their daily experiences.
+                    </p>
+                  </div>
                 </div>
               </div>
 

@@ -78,25 +78,41 @@
   background-color: #dfdede;
 }
 
-.pillarNumber {
-  font-family: var(--font-heading);
-  font-size: clamp(22px, 2.4vw, 28px);
+.cardTitle {
+  font-family: var(--font-body);
+  font-size: clamp(1.1rem, 1.4vw, 1.2rem);
+  font-weight: 600;
   color: var(--color-accent-primary);
 }
 
-.pillarTitle {
-  font-family: var(--font-body);
-  font-size: clamp(16px, 1.4vw, 19px);
-  font-weight: 600;
-  color: var(--color-text);
-}
-
-.pillarDesc {
+.cardDesc {
   font-family: var(--font-body);
   font-size: clamp(13px, 1vw, 14px);
   line-height: 1.45;
   color: var(--color-text);
   opacity: 0.85;
+}
+
+.themeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 20px);
+  margin-top: 12px;
+}
+
+.themeCard {
+  border: 1.5px solid var(--color-border);
+  padding: clamp(16px, 2vw, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: var(--color-bg);
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.themeCard:hover {
+  transform: translateY(-2px);
+  background-color: #dfdede;
 }
 
 .actionRow {
@@ -119,7 +135,7 @@
 }
 
 .actionBtn:hover {
-  background-color: var(--color-border);
+  background-color: var(--color-accent-primary);
   color: var(--color-bg);
 }
 

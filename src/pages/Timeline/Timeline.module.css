@@ -74,6 +74,7 @@
   border-radius: 50%;
   background-color: var(--color-text);
   transition: transform var(--transition-fast), background-color var(--transition-fast);
+  margin: -12px;
 }
 
 .activeDot {
@@ -93,5 +94,5 @@
   font-size: clamp(16px, 1.4vw, 20px);
   font-weight: 500;
   color: var(--color-text);
-  margin: 0 0 clamp(18px, 2vw, 24px);
+  margin: -8px 0 clamp(18px, 2vw, 24px);
 }
