@@ -1,18 +1,25 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import logoSvg from '../../assets/logo.svg';
 import { SITE_CONFIG } from '../../config';
+import CornerBrackets from '../../components/CornerBrackets/CornerBrackets';
 import SocialLinks from '../../components/SocialLinks/SocialLinks';
 import styles from './Home.module.css';
 
 export default function Home() {
   return (
     <main className={styles.homeContainer}>
-      <div className={styles.innerContent}>
+      <CornerBrackets
+        className={styles.homeBrackets}
+        contentClassName={styles.bracketContent}
+      >
+        <div className={styles.innerContent}>
         {/* Left Column: Brand & Hero */}
         <section className={styles.heroSection}>
           <div className={styles.titleGroup}>
-            <h1 className={styles.mainTitle}>IDEASJAM</h1>
-            <h2 className={styles.yearTitle}>2027</h2>
+            <h1 className={styles.mainTitle}>
+              <img src={logoSvg} alt="IdeasJam 2027" className={styles.mainLogo} />
+            </h1>
           </div>
 
           <p className={styles.description}>
@@ -88,7 +95,8 @@ export default function Home() {
             <SocialLinks />
           </div>
         </section>
-      </div>
+        </div>
+      </CornerBrackets>
     </main>
   );
 }

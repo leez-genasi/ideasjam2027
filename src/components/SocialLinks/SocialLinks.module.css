@@ -1,7 +1,12 @@
 .socialContainer {
+  width: 100%;
+}
+
+.socialLinks {
   display: flex;
   align-items: center;
   gap: 20px;
+  width: 100%;
 }
 
 .socialLink {
@@ -27,3 +32,13 @@
   object-fit: contain;
 }
 
+.garageLink {
+  margin-left: auto;
+}
+
+.garageIcon {
+  display: block;
+  width: clamp(90px, 10vw, 122px);
+  height: auto;
+  object-fit: contain;
+}

@@ -1,58 +1,88 @@
 .page {
-  min-height: 100vh;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100vh;
+  max-height: 100dvh;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
   background-color: var(--color-bg);
+  background-image:
+    linear-gradient(rgba(30, 30, 30, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 30, 30, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
 .mainContainer {
   flex: 1;
+  min-height: 0;
+  overflow: hidden;
   display: flex;
+  align-items: center;
   justify-content: center;
-  padding: clamp(36px, 5vw, 64px) clamp(16px, 3vw, 32px) clamp(60px, 8vw, 100px);
+  padding: clamp(16px, 2.5vw, 40px) clamp(16px, 3vw, 48px);
 }
 
-.timelineContent {
+.timelineLayout {
   width: 100%;
-  max-width: 580px;
+  height: 100%;
+  max-height: 100%;
+  max-width: var(--max-content-width);
   display: flex;
-  flex-direction: column;
   align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  min-height: 0;
 }
 
 .pageTitle {
   font-family: var(--font-heading);
-  font-size: clamp(52px, 7vw, 92px);
+  font-size: clamp(54px, 7.5vw, 110px);
   font-weight: 400;
   color: var(--color-text);
-  margin: 0 0 clamp(28px, 4vw, 50px);
+  margin: 0;
   line-height: 0.9;
   letter-spacing: -0.01em;
   text-transform: lowercase;
-  text-align: center;
+  flex-shrink: 0;
+}
+
+.timelinePanel {
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  max-height: calc(100vh - 120px);
+  background-color: var(--color-bg);
+}
+
+.panelContent {
+  margin: clamp(24px, 4vw, 32px) clamp(44px, 4vw, 56px);
+  padding: clamp(2px, 2vw, 4px);
 }
 
 .timelineList {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   width: 100%;
 }
 
 .timelineItem {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
+  display: grid;
+  grid-template-columns: clamp(24px, 2.5vw, 32px) minmax(0, 1fr);
+  grid-template-areas: 'marker date' 'marker title';
+  align-items: start;
+  column-gap: clamp(16px, 2vw, 24px);
+  row-gap: 6px;
   width: 100%;
   position: relative;
 }
 
 .eventDate {
+  grid-area: date;
   font-family: var(--font-body);
   font-size: clamp(13px, 1.1vw, 15px);
   color: var(--color-text);
-  margin-bottom: 8px;
+  margin: 0;
   font-weight: 400;
 }
 
@@ -62,10 +92,14 @@
 }
 
 .markerContainer {
+  grid-area: marker;
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 8px;
+  align-self: stretch;
+  box-sizing: border-box;
+  padding-top: calc(clamp(13px, 1.1vw, 15px) + 6px);
+  margin-bottom: calc(-1 * clamp(36px, 3vw, 44px));
 }
 
 .markerDot {
@@ -74,7 +108,7 @@
   border-radius: 50%;
   background-color: var(--color-text);
   transition: transform var(--transition-fast), background-color var(--transition-fast);
-  margin: -12px;
+  flex: 0 0 auto;
 }
 
 .activeDot {
@@ -84,15 +118,70 @@
 
 .connectorLine {
   width: 1.5px;
-  height: clamp(34px, 4vw, 52px);
+  flex: 1;
+  min-height: clamp(48px, 4vw, 56px);
   background-color: var(--color-text);
   margin: 4px 0;
 }
 
 .eventTitle {
+  grid-area: title;
   font-family: var(--font-body);
   font-size: clamp(16px, 1.4vw, 20px);
   font-weight: 500;
   color: var(--color-text);
-  margin: -8px 0 clamp(18px, 2vw, 24px);
+  margin: 0 0 clamp(36px, 3vw, 44px);
+}
+
+@media (max-width: 900px) {
+  .mainContainer {
+    padding: 12px 16px 20px;
+  }
+
+  .timelineLayout {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pageTitle {
+    font-size: clamp(40px, 9vw, 64px);
+    text-align: center;
+  }
+
+  .timelinePanel {
+    width: 100%;
+    max-height: calc(100vh - 150px);
+  }
+
+  .timelineItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 0;
+  }
+
+  .eventDate {
+    margin-bottom: 8px;
+  }
+
+  .markerContainer {
+    align-self: auto;
+    margin-bottom: 8px;
+    padding-top: 0;
+  }
+
+  .markerDot {
+    margin: -12px;
+  }
+
+  .connectorLine {
+    flex: initial;
+    height: clamp(56px, 8vw, 72px);
+    min-height: 0;
+  }
+
+  .eventTitle {
+    margin: -8px 0 clamp(36px, 3vw, 44px);
+  }
 }

@@ -7,6 +7,7 @@ export const SITE_CONFIG = {
   socials: {
     instagram: 'https://www.instagram.com/ideasjam_ntu/',
     telegram: '', // Left empty until channel is created
+    garage: 'https://www.garage-eee.com/',
   },
 };
 
