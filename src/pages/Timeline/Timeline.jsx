@@ -19,7 +19,6 @@ function updateEventStatus(eventDateStartString, eventDateEndString, today) {
   eventDateEnd.setHours(0, 0, 0, 0);
   
   console.log(today);
-  console.log(eventDateStart)
   if (eventDateStart.getTime() < today.getTime() && eventDateStart.getTime() <= eventDateEnd.getTime()) return true;
   return false;
 }
